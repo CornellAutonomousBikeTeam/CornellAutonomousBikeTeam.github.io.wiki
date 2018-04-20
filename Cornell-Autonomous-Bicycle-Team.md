@@ -1,5 +1,3 @@
-# Cornell Autonomous Bicycle Team
-
 Welcome to the guides for Cornell's Autonomous Bicycle Team.
 
 # Introduction to the Bikes
